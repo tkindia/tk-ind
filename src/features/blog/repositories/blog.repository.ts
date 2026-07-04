@@ -142,8 +142,7 @@ export class BlogRepository {
       .from("blog_posts")
       .select(`
         *,
-        category:blog_categories(name, slug),
-        author:profiles!blog_posts_author_profile_id_fkey(full_name, avatar_url)
+        category:blog_categories(name, slug)
       `)
       .eq("slug", slug)
       .eq("status", "published")
@@ -151,6 +150,19 @@ export class BlogRepository {
       .single();
 
     if (error || !data) return null;
+
+    // Fetch author separately (avoids RLS issues on profiles)
+    let authorName: string | null = null;
+    let authorAvatar: string | null = null;
+    if (data.author_profile_id) {
+      const { data: author } = await supabase
+        .from("profiles")
+        .select("full_name, avatar_url")
+        .eq("id", data.author_profile_id)
+        .maybeSingle();
+      authorName = author?.full_name || null;
+      authorAvatar = author?.avatar_url || null;
+    }
 
     const { data: tagRows } = await supabase
       .from("blog_post_tags")
@@ -165,14 +177,13 @@ export class BlogRepository {
       .eq("post_id", data.id);
 
     const cat = data.category as unknown as { name: string; slug: string } | null;
-    const author = data.author as unknown as { full_name: string; avatar_url: string | null } | null;
 
     return {
       ...data,
       category_name: cat?.name || null,
       category_slug: cat?.slug || null,
-      author_name: author?.full_name || null,
-      author_avatar: author?.avatar_url || null,
+      author_name: authorName,
+      author_avatar: authorAvatar,
       secondary_keywords: data.secondary_keywords || [],
       search_keywords: data.search_keywords || [],
       tags,
