@@ -3,7 +3,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { Container } from "@/components/layout";
 import { BlogRepository } from "@/features/blog";
-import { ArrowLeft, Calendar, Clock, User, Share2, Printer } from "lucide-react";
+import { ArrowLeft, Calendar, Clock, User, Share2 } from "lucide-react";
 
 export async function generateMetadata(props: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await props.params;
@@ -146,12 +146,9 @@ export default async function BlogPostPage(props: { params: Promise<{ slug: stri
                 <ArrowLeft className="h-4 w-4" /> Back to Blog
               </Link>
               <div className="flex gap-2">
-                <button type="button" onClick={() => {}} className="rounded-lg border border-border p-2 text-text-secondary hover:text-primary" aria-label="Share">
+                <a href={`https://twitter.com/intent/tweet?url=https://tki-c62m.vercel.app/blog/${slug}&text=${encodeURIComponent(post.title)}`} target="_blank" rel="noopener noreferrer" className="rounded-lg border border-border p-2 text-text-secondary hover:text-primary" aria-label="Share on Twitter">
                   <Share2 className="h-4 w-4" />
-                </button>
-                <button type="button" onClick={() => {}} className="rounded-lg border border-border p-2 text-text-secondary hover:text-primary" aria-label="Print">
-                  <Printer className="h-4 w-4" />
-                </button>
+                </a>
               </div>
             </div>
 
