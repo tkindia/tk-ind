@@ -3,7 +3,7 @@
 import { useState, useEffect } from "react";
 import { useRouter } from "next/navigation";
 import { Plus, Trash2 } from "lucide-react";
-import { createTagAction, deleteTagAction } from "@/features/blog";
+import { createTagAction, deleteTagAction } from "@/features/blog/actions";
 
 export default function AdminTagsPage() {
   const router = useRouter();

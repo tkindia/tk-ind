@@ -3,7 +3,7 @@
 import { useState, useEffect } from "react";
 import { useRouter } from "next/navigation";
 import { Plus, Trash2 } from "lucide-react";
-import { createCategoryAction, deleteCategoryAction } from "@/features/blog";
+import { createCategoryAction, deleteCategoryAction } from "@/features/blog/actions";
 
 export default function AdminCategoriesPage() {
   const router = useRouter();
