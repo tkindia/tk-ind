@@ -39,13 +39,13 @@ export async function POST(request: Request) {
           subject: `New Query: ${queryType} — ${fullName}`,
           html: `
             <div style="font-family: system-ui, sans-serif; max-width: 600px; margin: 0 auto;">
-              <div style="background: #6FCF97; padding: 20px; border-radius: 12px 12px 0 0;">
+              <div style="background: #9CA566; padding: 20px; border-radius: 12px 12px 0 0;">
                 <h1 style="color: white; margin: 0; font-size: 20px;">New Query on TalkIndia</h1>
               </div>
               <div style="border: 1px solid #e5e7eb; border-top: none; padding: 24px; border-radius: 0 0 12px 12px;">
                 <table style="width: 100%; border-collapse: collapse; font-size: 14px;">
                   <tr><td style="padding: 8px 0; color: #6b7280; width: 120px;">Name</td><td style="padding: 8px 0; font-weight: 600;">${fullName}</td></tr>
-                  <tr><td style="padding: 8px 0; color: #6b7280;">Email</td><td style="padding: 8px 0;"><a href="mailto:${email}" style="color: #6FCF97;">${email}</a></td></tr>
+                  <tr><td style="padding: 8px 0; color: #6b7280;">Email</td><td style="padding: 8px 0;"><a href="mailto:${email}" style="color: #9CA566;">${email}</a></td></tr>
                   ${phone ? `<tr><td style="padding: 8px 0; color: #6b7280;">Phone</td><td style="padding: 8px 0;">${phone}</td></tr>` : ""}
                   <tr><td style="padding: 8px 0; color: #6b7280;">Type</td><td style="padding: 8px 0;">${queryType}</td></tr>
                 </table>

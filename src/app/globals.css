@@ -2,16 +2,16 @@
 
 @theme inline {
   /* Brand Colors */
-  --color-primary: #6FCF97;
-  --color-primary-hover: #57C784;
-  --color-primary-light: #EAF9F0;
+  --color-primary: #9CA566;
+  --color-primary-hover: #8B9459;
+  --color-primary-light: #F4F5EE;
 
   /* Backgrounds */
   --color-background: #FFFFFF;
-  --color-surface: #F8FCF9;
+  --color-surface: #FAFAF7;
 
   /* Borders */
-  --color-border: #DCEFE3;
+  --color-border: #E5E5DC;
   --color-divider: #E5E7EB;
 
   /* Text */

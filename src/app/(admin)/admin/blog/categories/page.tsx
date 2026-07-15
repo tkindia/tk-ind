@@ -10,7 +10,7 @@ export default function AdminCategoriesPage() {
   const [categories, setCategories] = useState<{ id: string; name: string; slug: string; color: string | null }[]>([]);
   const [name, setName] = useState("");
   const [slug, setSlug] = useState("");
-  const [color, setColor] = useState("#6FCF97");
+  const [color, setColor] = useState("#9CA566");
   const [loading, setLoading] = useState(false);
 
   useEffect(() => {
