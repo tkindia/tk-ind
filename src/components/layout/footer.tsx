@@ -25,6 +25,12 @@ export function Footer() {
                 India&apos;s trusted mental healthcare marketplace. Find
                 verified therapists and book secure consultations.
               </p>
+              <div className="mt-4 space-y-1 text-xs text-muted">
+                <p>TALKINDIA- THERAPY HEALS PRIVATE LIMITED</p>
+                <p>CIN: U86909DC2026PTC473212</p>
+                <p>New Delhi, Delhi, India</p>
+                <p>Email: <a href="mailto:support@talkindia.in" className="hover:text-primary">support@talkindia.in</a></p>
+              </div>
               <div className="mt-4">
                 <p className="text-xs font-medium text-text">Stay updated with mental health tips</p>
                 <div className="mt-2">
