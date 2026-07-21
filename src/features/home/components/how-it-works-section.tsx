@@ -5,18 +5,18 @@ import { StepCard } from "./step-card";
 const steps = [
   {
     icon: Search,
-    title: "Find the Right Therapist",
-    description: "Browse therapists by specialization, language, and experience.",
+    title: "Find the Right Professional",
+    description: "Browse by specialization, language, and experience.",
   },
   {
     icon: CalendarDays,
-    title: "Choose a Time Slot",
-    description: "View availability and select a convenient appointment.",
+    title: "Choose a Convenient Time",
+    description: "View availability and select an appointment slot.",
   },
   {
     icon: CreditCard,
-    title: "Secure Your Booking",
-    description: "Confirm instantly using Razorpay with secure online payment.",
+    title: "Book Securely Online",
+    description: "Confirm your appointment with secure online payment.",
   },
   {
     icon: Video,

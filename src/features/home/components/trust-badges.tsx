@@ -1,18 +1,10 @@
-import { ShieldCheck, Lock, EyeOff } from "lucide-react";
+import { ShieldCheck, Lock, Calendar, UserCheck } from "lucide-react";
 
 const badges = [
-  {
-    icon: ShieldCheck,
-    label: "Verified Therapists",
-  },
-  {
-    icon: Lock,
-    label: "Secure Payments",
-  },
-  {
-    icon: EyeOff,
-    label: "Private Sessions",
-  },
+  { icon: UserCheck, label: "Qualified & Verified Professionals" },
+  { icon: Lock, label: "Secure Online Consultations" },
+  { icon: ShieldCheck, label: "Confidential & Privacy-Focused Care" },
+  { icon: Calendar, label: "Flexible Appointment Scheduling" },
 ] as const;
 
 export function TrustBadges() {

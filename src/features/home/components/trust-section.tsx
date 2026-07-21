@@ -41,11 +41,10 @@ export function TrustSection() {
         <div className="mt-16 sm:mt-20">
           <div className="max-w-md">
             <h2 className="text-2xl font-bold tracking-tight text-text sm:text-3xl">
-              Why people choose TalkIndia
+              Why People Trust TalkIndia
             </h2>
             <p className="mt-3 text-base leading-relaxed text-text-secondary">
-              We make it simple to find quality mental healthcare that fits your
-              life.
+              Finding mental health support should feel safe, simple, and clear. TalkIndia helps you discover qualified professionals, compare options, and book care that fits your needs and schedule.
             </p>
           </div>
 

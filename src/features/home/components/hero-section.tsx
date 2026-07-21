@@ -38,14 +38,11 @@ export function HeroSection() {
           >
             {/* Headline group — tighter internal spacing */}
             <h1 className="text-4xl font-bold leading-tight tracking-tight text-text sm:text-5xl lg:text-[3.5rem] lg:leading-[1.1]">
-              Find the Right{" "}
-              <span className="text-primary">Mental Health</span>{" "}
-              Professional
+              Every Conversation Can Be the Beginning of{" "}
+              <span className="text-primary">Healing.</span>
             </h1>
             <p className="mt-4 max-w-lg text-lg leading-relaxed text-text-secondary sm:mt-5">
-              Book verified therapists, attend secure video consultations, and
-              take the first step toward better mental health — all from the
-              comfort of your home.
+              Whether you&apos;re navigating stress, anxiety, relationship challenges, or personal growth, TalkIndia helps you connect with qualified mental health professionals for compassionate, confidential online support at your convenience.
             </p>
 
             {/* Search — more breathing room */}
@@ -65,7 +62,7 @@ export function HeroSection() {
                 href="/find-therapists"
                 className="rounded-xl border border-border bg-white px-7 py-3.5 text-base font-medium text-text transition-all hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
               >
-                Find Therapist
+                Find a Therapist
               </Link>
             </div>
 

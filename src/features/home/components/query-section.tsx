@@ -76,6 +76,9 @@ export function QuerySection() {
             <h2 className="mt-2 text-2xl font-bold text-text sm:text-3xl">
               Not Sure Where to Start?
             </h2>
+            <p className="mt-2 text-sm italic text-primary/80">
+              You don&apos;t have to navigate this alone. We&apos;re here to help you take the first step with clarity and care.
+            </p>
             <p className="mt-4 text-base leading-relaxed text-text-secondary">
               Whether you&apos;re exploring therapy for the first time or need help navigating our platform, 
               our team is here to guide you. No question is too small.

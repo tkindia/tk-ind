@@ -65,6 +65,13 @@ export function Footer() {
               Made with care for better mental health.
             </p>
           </div>
+
+          {/* Disclaimer */}
+          <div className="mt-6 border-t border-border pt-6">
+            <p className="text-xs leading-relaxed text-muted">
+              TalkIndia connects users with mental health professionals through its platform. Information on this website is provided for educational purposes only and should not be considered a substitute for personalized medical or mental health advice. If you are experiencing a mental health emergency or are at immediate risk of harm, please contact your local emergency services or visit the nearest emergency department immediately.
+            </p>
+          </div>
         </div>
       </Container>
     </footer>

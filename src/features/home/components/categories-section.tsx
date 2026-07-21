@@ -68,11 +68,10 @@ export function CategoriesSection() {
       <Container>
         <div className="max-w-md">
           <h2 className="text-2xl font-bold tracking-tight text-text sm:text-3xl">
-            What are you looking for?
+            Support for What You&apos;re Going Through
           </h2>
           <p className="mt-3 text-base leading-relaxed text-text-secondary">
-            Browse by category to find a therapist who specializes in what
-            you&apos;re going through.
+            Browse by concern to find qualified professionals who support what you&apos;re experiencing.
           </p>
         </div>
 
